@@ -13,7 +13,7 @@ A C++17 header-only library implementing `multi_vector<Ts...>` - a container tha
 ```cpp
 #include "multi_vector.hpp"
 
-// Create a multi_vector that can store ints, doubles, and strings
+// Create a multi_vector that can store ints, doubles, and strings ankit singh
 auto vec = multi_vector<int, double, std::string>::builder()
     .capacity<int>(100)
     .capacity<double>(50)
@@ -88,3 +88,4 @@ cmake --build . --config Release
 # or
 ./tests                 # Linux/macOS
 ```
+
